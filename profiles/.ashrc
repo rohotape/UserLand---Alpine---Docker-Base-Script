@@ -1,0 +1,11 @@
+# Nice colored prompt (green user@host, blue directory)
+PS1='\[\e[01;32m\]\u@\h\[\e[00m\]:\[\e[01;34m\]\w\[\e[00m\]\$ '
+
+# Colored output
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+
+# Load external aliases file
+[ -f ~/.aliases ] && . ~/.aliases
+[ -f ~/setup_scripts/fix_reboot.sh ] && . ~/setup_scripts/fix_reboot.sh
+

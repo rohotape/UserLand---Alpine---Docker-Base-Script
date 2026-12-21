@@ -1,0 +1,16 @@
+auto lo
+iface lo inet loopback
+iface lo inet6 loopback
+
+auto eth0
+iface eth0 inet static
+	address 10.0.2.15/24
+	gateway 10.0.2.2
+iface eth0 inet6 static
+	address fec0::5054:ff:fe12:3456/64
+	gateway fe80::2
+
+auto sit0
+iface sit0 inet dhcp
+iface sit0 inet6 auto
+

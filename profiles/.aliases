@@ -1,0 +1,6 @@
+alias ll='ls -lah'
+alias la='ls -A'
+alias dps='docker ps -a'
+alias di='docker images'
+alias dlog='tail -f /var/log/dockerd.log'
+alias shutdown='sudo poweroff -d 0'
