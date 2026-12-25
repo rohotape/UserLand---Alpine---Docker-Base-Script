@@ -25,7 +25,7 @@ elif [ -d "$OFFLINE_DIR" ] && ls "$OFFLINE_DIR"/*.apk >/dev/null 2>&1; then
 else
     echo "No offline archive found — installing from online repositories..."
     sudo apk update
-    sudo apk add util-linux-misc openrc docker docker-cli-compose alpine-conf vim nano shadow shadow-login nftables git
+    sudo apk add util-linux-misc openrc docker docker-cli-compose alpine-conf vim nano shadow shadow-login nftables git openssl
 fi
 
 echo "///// STOP APK OFFLINE CHECK "
